@@ -59,3 +59,4 @@ Tahmin puanları gözden geçirilmeli ve sprint planlamaları kontrol edilmelidi
 Unit test'ler için ayrılan efor/saat arttırılmalı
 
 
+https://miro.com/app/board/uXjVOvWL9ts=/
